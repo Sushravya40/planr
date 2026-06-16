@@ -42,3 +42,17 @@ Start the Vite development server:
 npm run dev
 ```
 Open your browser and navigate to `http://localhost:5173` (or the port provided in your terminal) to start managing your tasks!
+
+---
+
+## 📸 Screenshots
+
+*(Add your screenshots here. You can drag and drop images directly into GitHub to upload them!)*
+
+---
+
+## 🔮 Future Enhancements
+
+* **Due Dates & Reminders:** Add calendar integration for strict deadlines.
+* **Categories/Tags:** Organize tasks into custom categories.
+* **User Accounts:** Enable cloud sync with a backend database system.
