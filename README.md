@@ -1,16 +1,44 @@
-# React + Vite
+# Planr (TaskMan) ✅
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Planr is a modern, lightweight, and user-friendly Task Manager built with React and Vite. It helps you stay organized by allowing you to easily add, update, and track your daily tasks.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Task Management:** Seamlessly add, edit, and delete tasks.
+* **Progress Tracking:** A visual progress tracker to keep you motivated as you complete tasks.
+* **Persistent Storage:** Uses browser `localStorage` to save your tasks, ensuring you never lose your to-do list even after refreshing the page.
+* **Clear All:** A convenient button to clear all completed tasks at once.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Frontend:** React 18
+* **Build Tool:** Vite
+* **Styling:** Custom CSS (`Style.css` and `index.css`)
 
-## Expanding the ESLint configuration
+## ⚙️ Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these simple steps to run the application on your local machine:
+
+### 1. Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your computer.
+
+### 2. Installation
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/Sushravya40/planr.git
+   ```
+2. Navigate into the project folder:
+   ```bash
+   cd planr
+   ```
+3. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+### 3. Running the App
+Start the Vite development server:
+```bash
+npm run dev
+```
+Open your browser and navigate to `http://localhost:5173` (or the port provided in your terminal) to start managing your tasks!
